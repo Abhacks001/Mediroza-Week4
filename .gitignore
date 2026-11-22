@@ -1,0 +1,11 @@
+# Raw reconnaissance evidence
+evidence/
+
+# Detailed assessment notes pending review
+notes/m1-reconnaissance.md
+
+# Sensitive local configuration
+.env
+.env.*
+*.key
+*.pem
