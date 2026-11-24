@@ -1,66 +1,101 @@
-
 # Networkwalks B084 — Week 4 Cybersecurity Project
 
 ## Project Overview
 
-An authorised cybersecurity assessment focused on
-practical reconnaissance, security configuration
-review, evidence collection, and documentation.
+An authorised black-box cybersecurity assessment
+focused on reconnaissance, vulnerability assessment,
+security configuration review, evidence collection,
+and professional penetration testing documentation.
 
 ## Testing Environment
 
 - Kali Linux 2026.3
 - Oracle VirtualBox
+- Windows
+- Firefox
+
+## Tools Used
+
 - curl
 - OpenSSL
 - dig
+- WHOIS
+- WhatWeb
+- Maltego
+- theHarvester
 
-## Milestone 1 — Initial Reconnaissance
+## Milestone 1 — Activities Completed
 
-### Activities Completed
+- HTTP response and security header assessment.
+- TLS certificate inspection and verification.
+- DNS record investigation.
+- SPF and DMARC analysis.
+- CAA and DNSSEC assessment.
+- Initial DKIM investigation.
+- WHOIS domain registration analysis.
+- Web technology fingerprinting.
+- Maltego infrastructure mapping.
+- Passive OSINT reconnaissance.
+- Manual application assessment.
+- Authentication security assessment.
+- HTML source code assessment.
+- Evidence collection and documentation.
 
-1. HTTP response inspection
-2. TLS certificate examination
-3. HTTPS certificate verification
-4. HTTP security header assessment
-5. DNS record investigation
-6. SPF and DMARC analysis
-7. CAA configuration assessment
-8. DNSSEC investigation
-9. Initial DKIM assessment
+## Preliminary Security Findings
 
-## Preliminary Observations
+- Missing recommended HTTP security headers.
+- DMARC policy configured as p=none.
+- No observed CAA records.
+- Unsigned DNSSEC configuration.
+- PHP version information disclosure.
+- CMS version information disclosure.
+- Missing observed HttpOnly cookie attribute.
+- No explicit SameSite cookie attribute.
 
-- HTTPS connectivity and certificate verification succeeded.
-- Several recommended HTTP security headers were not observed.
-- SPF and DMARC records were identified.
-- Potential DNS and email security hardening opportunities were noted.
-- DKIM signing status remains undetermined.
+These findings represent potential security
+hardening opportunities rather than confirmed
+exploitable vulnerabilities.
 
 ## Documentation
 
-- `notes/m1-reconnaissance.md` — Detailed investigation notes
-- `notes/m1-summary.md` — Reconnaissance summary
+- notes/m1-summary.md
+- notes/m1-maltego.md
+- notes/m1-theharvester.md
+- notes/m1-application-assessment.md
+- notes/m1-authentication-assessment.md
+- notes/m1-source-assessment.md
 
-## Evidence
+Detailed reconnaissance notes and raw evidence
+are maintained locally.
 
-Supporting evidence is maintained separately
-and should be reviewed before public disclosure.
+## Evidence Management
+
+Sensitive evidence is excluded from Git tracking.
+Selected documentation is maintained in a private
+GitHub repository.
 
 ## Security and Ethics
 
 Testing is limited to authorised activities.
+Confidential information must be protected.
 
-No exploitation or access to patient information
-was performed during Milestone 1.
-
-Preliminary findings do not establish
-exploitable vulnerabilities.
+No authentication bypass or access to confidential
+patient records has been performed to date.
 
 ## Project Status
 
-Milestone 1 — Initial reconnaissance documented.
+- Initial reconnaissance: Completed.
+- Supplementary reconnaissance: Completed.
+- Application assessment: Completed.
+- Preliminary authentication assessment: Completed.
+- HTML source assessment: Completed.
+- Milestone 1 full objective: Outstanding.
+- Milestone 2 — PDF decryption: Pending.
+- Milestone 3 — Financial information: Pending.
+- Milestone 4 — Penetration testing report: In progress.
 
-Further testing is subject to the approved
-scope and project requirements.
+## Limitations
 
+No designated test credentials have been provided.
+Server-side authentication security remains unverified.
+No exploitable vulnerability has been confirmed.
