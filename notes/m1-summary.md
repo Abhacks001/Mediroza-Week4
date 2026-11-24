@@ -147,3 +147,22 @@ during this phase.
 Further testing requires confirmation of the
 authorised scope and appropriate safeguards
 for confidential information.
+## Supplementary Application Assessments
+
+The following assessments were completed:
+- Manual application assessment.
+- Authentication configuration assessment.
+- Client-side HTML source assessment.
+
+Detailed observations, preliminary findings,
+recommendations and limitations are documented in:
+- notes/m1-application-assessment.md
+- notes/m1-authentication-assessment.md
+- notes/m1-source-assessment.md
+
+## Updated Milestone Status
+- Application assessment: Completed.
+- Authentication configuration assessment: Completed.
+- Client-side source assessment: Completed.
+- Vulnerability validation: Pending.
+- Full Milestone 1 objective: Outstanding.
