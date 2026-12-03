@@ -14,6 +14,8 @@ Disallow: /patient/
 Disallow: /staff/
 Disallow: /old/
 
+![robots.txt curl output](../screenshots/m1/00-robots-txt-curl.png)
+
 Finding: The robots.txt file revealed three directories the
 site owner did not want indexed. /patient/ became the
 target for Milestone 1. /old/ later became relevant to
@@ -55,6 +57,8 @@ syntax; check the manual that corresponds to your MySQL
 server version for the right syntax to use near ''' at
 line 1
 
+![SQL injection error](../screenshots/m1/01-sqli-error.png)
+
 Finding: The single quote broke the SQL query syntax and
 triggered a raw database error. This confirms the login
 form is vulnerable to SQL injection — user input is being
@@ -66,6 +70,8 @@ or parameterisation.
 Payload:
 Username: admin' --
 Password: anything
+
+![Login bypass payload entered](../screenshots/m1/02-login-bypass-payload.png)
 
 How it works: The single quote closes the string literal
 in the SQL query. The double dash (--) comments out the
@@ -85,6 +91,7 @@ Downloaded:
 - patient_report_2.pdf — Pathology Report, P. Reddy (LR-2024-1192)
 - patient_report_3.pdf — Pathology Report, E. Thompson (LR-2024-1205)
 
+![Patient portal with 3 reports listed](../screenshots/m1/03-portal-reports-list.png)
 All three files are described as password-protected
 PDFs on the portal.
 
@@ -96,9 +103,10 @@ PDFs on the portal.
    following the bypass (High)
 
 ## Evidence
-- screenshots/m1-sqli-error.png
-- screenshots/m1-login-bypass.png
-- screenshots/m1-portal-reports-list.png
+- screenshots/m1/00-robots-txt-curl.png
+- screenshots/m1/01-sqli-error.png
+- screenshots/m1/02-login-bypass-payload.png
+- screenshots/m1/03-portal-reports-list.png
 
 ## Status
 Milestone 1 completed. Access obtained and all three

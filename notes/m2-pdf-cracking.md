@@ -36,6 +36,10 @@ Result: Exhausted wordlist. No match. ACCESS DENIED.
 Attempt 2 — JTR wordlist (larger, instructor-supplied):
 Result: patient_report_3.pdf → !@#$%^&
 
+![Report 2 unlocked and opened — P. Reddy](../screenshots/m2/01-report2-opened.png)
+
+![Report 3 unlocked and opened — E. Thompson](../screenshots/m2/02-report3-opened.png)
+
 Lesson: When a small wordlist fails, it does not mean the
 file is unbreakable — it means the password is outside
 the most common set. Switching to a larger, more
@@ -52,6 +56,9 @@ qpdf --password='123456'   --decrypt patient_report_1.pdf report1.pdf
 qpdf --password='password' --decrypt patient_report_2.pdf report2.pdf
 qpdf --password='!@#$%^&'  --decrypt patient_report_3.pdf report3.pdf
 
+
+![qpdf decrypt commands for all three PDFs](../screenshots/m2/03-qpdf-decrypt-commands.png)
+
 Result: Three unlocked, password-free copies created
 (report1.pdf, report2.pdf, report3.pdf). An unlocked
 copy is required because a still-encrypted PDF only
@@ -67,10 +74,9 @@ other metadata is hidden until the file is decrypted.
    wordlist.
 
 ## Evidence
-- screenshots/m2-hash-extraction.png
-- screenshots/m2-crack-report1-2.png
-- screenshots/m2-crack-report3-jtr.png
-- screenshots/m2-qpdf-decrypt.png
+- screenshots/m2/01-report2-opened.png
+- screenshots/m2/02-report3-opened.png
+- screenshots/m2/03-qpdf-decrypt-commands.png
 
 ## Status
 Milestone 2 completed. All three PDFs successfully

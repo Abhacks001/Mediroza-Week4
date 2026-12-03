@@ -17,10 +17,16 @@ metadata only (Author: Mediroza Diagnostics Lab,
 Creator: Mediroza CMS 1.4.2, etc). No sensitive
 information disclosed.
 
+
+![exiftool output for report1 — no sensitive data](../screenshots/m3/01-exiftool-report1.png)
+
 Findings for report3.pdf — key fields:
 Author   : j.malik
 Comments : DB backup moved to /old before site
            migration, do not delete
+
+
+![exiftool output for report3 — j.malik metadata and backup note](../screenshots/m3/02-exiftool-report3-metadata.png)
 
 Finding: An IT staff member (username j.malik) left an
 internal note inside a patient-facing PDF file, referencing
@@ -50,6 +56,9 @@ Result: Directory listing is enabled (a server
 misconfiguration). The folder's contents are browsable
 like a file explorer, exposing:
 mediroza_db_backup_2019.sql (7k, last modified 2026-09-04)
+
+
+![/old/ directory listing showing the SQL backup file](../screenshots/m3/03-old-directory-listing.png)
 
 Finding: Directory listing being enabled on a server
 hosting internal backups is a Critical misconfiguration —
@@ -82,9 +91,15 @@ department, email, monthly salary (ZAR), date joined.
 Pathologist, CFO, Medical Director) and lower-level staff
 (receptionist, ward clerk).
 
+
+![Raw SQL backup — staff table rows](../screenshots/m3/04-sql-backup-staff-table.png)
+
 Table 2 — Shareholder details: shareholder name, share
 percentage, shares held, share class. 10 shareholder
 records recovered.
+
+
+![Raw SQL backup — shareholders table rows](../screenshots/m3/05-sql-backup-shareholders-table.png)
 
 ## Step 6 — Connect the clue back to the staff table
 
@@ -114,10 +129,11 @@ alongside the technical findings.
    (Critical)
 
 ## Evidence
-- screenshots/m3-exiftool-report3-metadata.png
-- screenshots/m3-old-directory-listing.png
-- screenshots/m3-sql-backup-staff-table.png
-- screenshots/m3-sql-backup-shareholders-table.png
+- screenshots/m3/01-exiftool-report1.png
+- screenshots/m3/02-exiftool-report3-metadata.png
+- screenshots/m3/03-old-directory-listing.png
+- screenshots/m3/04-sql-backup-staff-table.png
+- screenshots/m3/05-sql-backup-shareholders-table.png
 
 ## Status
 Milestone 3 completed. Full attack chain documented from
